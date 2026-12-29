@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
+  <title>DanmakuFlow</title>
+  <defs><linearGradient id="dmf-jet" x1="10" y1="8" x2="48" y2="55" gradientUnits="userSpaceOnUse"><stop stop-color="#FF883E"/><stop offset=".5" stop-color="#FF5345"/><stop offset="1" stop-color="#F22967"/></linearGradient></defs>
+  <path fill="url(#dmf-jet)" fill-rule="evenodd" d="M14 7H38C51.25 7 61 16.98 61 30C61 42.9 50.7 53 37.5 53H26L13.1 60.15C11.5 61.04 9.7 59.67 10.15 57.9L11.4 53H8C2 53 2 44 8 44H21C25 44 25 38 21 38H17C11 38 11 29 17 29H23.5C27.5 29 27.5 23 23.5 23H6C0 23 0 14 6 14H10.1C8 10.8 10.1 7 14 7ZM32 21.6V38.4C32 40.45 34.15 41.55 35.89 40.45L49.32 32.12C50.99 31.09 50.99 28.91 49.32 27.88L35.89 19.55C34.15 18.45 32 19.55 32 21.6Z"/>
+  <circle cx="5" cy="33.5" r="4.2" fill="#FF7040"/>
+</svg>

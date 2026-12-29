@@ -1,4 +1,8 @@
-# DanmakuFlow
+<p align="center">
+  <img src="./.github/assets/logo.svg" width="80" height="80" alt="DanmakuFlow logo">
+</p>
+
+<h1 align="center">DanmakuFlow</h1>
 
 Go 直播弹幕项目，由 JavaLyHn 维护。支持 WebSocket 房间、弹幕广播、点赞与在线连接数统计，提供浏览器界面与终端客户端，使用 Redis 进行跨节点分发，使用 Kafka 和 MySQL 完成异步持久化。
 
